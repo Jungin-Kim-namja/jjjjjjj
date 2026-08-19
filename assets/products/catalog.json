@@ -1,0 +1,1712 @@
+[
+  {
+    "imageId": "01",
+    "file": "png/01.png",
+    "category": "skincare",
+    "nameKo": "저자극 수분 토너",
+    "nameEn": "Hydrating Toner",
+    "vessel": "반투명 아쿠아 글라스톤 원통 보틀 + 무광 화이트 스크류 캡",
+    "color": "아쿠아 민트 + 화이트",
+    "volume": "200 mL",
+    "feature": "물처럼 흐르는 워터 타입. 세안 직후 첫 단계 수분 보충용, 무향·저자극 콘셉트.",
+    "rarity": "common",
+    "suggestedPrice": 900,
+    "tags": [
+      "hydration",
+      "daily",
+      "toner",
+      "mint"
+    ]
+  },
+  {
+    "imageId": "02",
+    "file": "png/02.png",
+    "category": "skincare",
+    "nameKo": "비타민 브라이트닝 세럼",
+    "nameEn": "Vitamin Brightening Serum",
+    "vessel": "앰버(호박색) 유리 보틀 + 블랙 스포이드 캡",
+    "color": "앰버 옐로우 + 블랙",
+    "volume": "30 mL",
+    "feature": "고농축 비타민 세럼. 산화 방지를 위한 차광 용기라 색이 진하고, 광택이 강해 사진에서 눈에 잘 띔.",
+    "rarity": "popular",
+    "suggestedPrice": 2200,
+    "tags": [
+      "vitamin",
+      "glow",
+      "serum",
+      "amber"
+    ]
+  },
+  {
+    "imageId": "03",
+    "file": "png/03.png",
+    "category": "skincare",
+    "nameKo": "세라마이드 수분 크림",
+    "nameEn": "Ceramide Moisture Cream",
+    "vessel": "넓고 낮은 원형 자르 + 두꺼운 라이트 그레이 리드",
+    "color": "아이스 화이트 + 실버 그레이",
+    "volume": "50 mL",
+    "feature": "꾸덕한 밤 타입 보습 크림. 낮고 넓은 실루엣이라 스튜디오 배치에서 앞줄 채우기에 좋음.",
+    "rarity": "popular",
+    "suggestedPrice": 2600,
+    "tags": [
+      "barrier",
+      "cream",
+      "winter",
+      "jar"
+    ]
+  },
+  {
+    "imageId": "04",
+    "file": "png/04.png",
+    "category": "skincare",
+    "nameKo": "약산성 클렌징 폼",
+    "nameEn": "Low-pH Cleansing Foam",
+    "vessel": "세로로 긴 플라스틱 튜브 + 플립 캡",
+    "color": "스카이 블루 + 화이트",
+    "volume": "150 mL",
+    "feature": "매일 쓰는 데일리 클렌저. 길쭉한 실루엣이라 뒷줄 세로 라인을 만들 때 유용.",
+    "rarity": "common",
+    "suggestedPrice": 800,
+    "tags": [
+      "cleanser",
+      "daily",
+      "tube",
+      "blue"
+    ]
+  },
+  {
+    "imageId": "05",
+    "file": "png/05.png",
+    "category": "skincare",
+    "nameKo": "나이아신아마이드 앰플",
+    "nameEn": "Niacinamide Ampoule",
+    "vessel": "프로스티드 핑크 유리 앰플 + 로즈 브라운 스포이드",
+    "color": "베이비 핑크 + 로즈 브라운",
+    "volume": "30 mL",
+    "feature": "톤 보정용 고농축 앰플. 작고 예뻐서 인증샷 소품으로 자주 쓰이는 타입.",
+    "rarity": "rare",
+    "suggestedPrice": 3200,
+    "tags": [
+      "ampoule",
+      "tone",
+      "pink",
+      "glass"
+    ]
+  },
+  {
+    "imageId": "06",
+    "file": "png/06.png",
+    "category": "skincare",
+    "nameKo": "토너 패드",
+    "nameEn": "Toner Pad",
+    "vessel": "넓은 원형 패드 통 + 그린 리드",
+    "color": "민트 그린 + 아이보리",
+    "volume": "70 매",
+    "feature": "닦아내는 각질·수분 패드. 뚜껑 지름이 커서 정면 배치 시 존재감이 큼.",
+    "rarity": "popular",
+    "suggestedPrice": 1900,
+    "tags": [
+      "pad",
+      "exfoliate",
+      "green",
+      "tub"
+    ]
+  },
+  {
+    "imageId": "07",
+    "file": "png/07.png",
+    "category": "skincare",
+    "nameKo": "발효 에센스",
+    "nameEn": "Ferment Essence",
+    "vessel": "유백색 보틀 + 샴페인 골드 펌프",
+    "color": "밀키 아이보리 + 골드",
+    "volume": "150 mL",
+    "feature": "쌀·효모 발효 콘셉트의 프리미엄 에센스. 차분한 색이라 어떤 배경에도 무난하게 붙음.",
+    "rarity": "rare",
+    "suggestedPrice": 4200,
+    "tags": [
+      "essence",
+      "ferment",
+      "luxury",
+      "pump"
+    ]
+  },
+  {
+    "imageId": "08",
+    "file": "png/08.png",
+    "category": "skincare",
+    "nameKo": "페이스 미스트",
+    "nameEn": "Face Mist",
+    "vessel": "반투명 보틀 + 스프레이 헤드",
+    "color": "워터 블루 + 스틸",
+    "volume": "100 mL",
+    "feature": "수시로 뿌리는 수분 미스트. 여행·기내 콘셉트 사진에서 자주 등장하는 아이템.",
+    "rarity": "common",
+    "suggestedPrice": 1100,
+    "tags": [
+      "mist",
+      "travel",
+      "blue",
+      "spray"
+    ]
+  },
+  {
+    "imageId": "09",
+    "file": "png/09.png",
+    "category": "skincare",
+    "nameKo": "페이셜 오일",
+    "nameEn": "Facial Oil",
+    "vessel": "투명 유리 보틀(오일이 비침) + 우드톤 스포이드",
+    "color": "골든 오일 + 다크 우드",
+    "volume": "30 mL",
+    "feature": "밤 마무리용 페이셜 오일. 유리 너머로 오일 색이 비쳐 조명 아래 반짝임이 큼.",
+    "rarity": "rare",
+    "suggestedPrice": 3600,
+    "tags": [
+      "oil",
+      "night",
+      "gold",
+      "glass"
+    ]
+  },
+  {
+    "imageId": "10",
+    "file": "png/10.png",
+    "category": "skincare",
+    "nameKo": "아이 크림",
+    "nameEn": "Eye Cream",
+    "vessel": "짧은 소용량 튜브 + 라벤더 캡",
+    "color": "라벤더 + 화이트",
+    "volume": "25 mL",
+    "feature": "눈가 전용 소용량 튜브. 키가 작아 앞줄 소품이나 빈틈 채우기에 적합.",
+    "rarity": "common",
+    "suggestedPrice": 1400,
+    "tags": [
+      "eye",
+      "small",
+      "lavender",
+      "tube"
+    ]
+  },
+  {
+    "imageId": "11",
+    "file": "png/11.png",
+    "category": "makeup",
+    "nameKo": "글로우 쿠션",
+    "nameEn": "Glow Cushion",
+    "vessel": "원형 쿠션 컴팩트 (두꺼운 케이스, 상단에 원형 엠블럼)",
+    "color": "피치 베이지 + 로즈 골드",
+    "volume": "15 g",
+    "feature": "촉촉한 광 베이스. 납작하고 넓어서 다른 제품 앞에 눕히듯 배치하기 좋음.",
+    "rarity": "popular",
+    "suggestedPrice": 2400,
+    "tags": [
+      "cushion",
+      "base",
+      "glow",
+      "peach"
+    ]
+  },
+  {
+    "imageId": "12",
+    "file": "png/12.png",
+    "category": "makeup",
+    "nameKo": "매트 파운데이션",
+    "nameEn": "Matte Foundation",
+    "vessel": "슬림한 유리 보틀 + 블랙 펌프",
+    "color": "누드 베이지 + 블랙",
+    "volume": "30 mL",
+    "feature": "밀착 매트 베이스. 내용물 색이 그대로 보이는 투명 보틀이라 톤이 선명함.",
+    "rarity": "popular",
+    "suggestedPrice": 2800,
+    "tags": [
+      "foundation",
+      "matte",
+      "beige",
+      "pump"
+    ]
+  },
+  {
+    "imageId": "13",
+    "file": "png/13.png",
+    "category": "makeup",
+    "nameKo": "컨실러",
+    "nameEn": "Concealer",
+    "vessel": "슬림 튜브 + 도포용 완드 캡",
+    "color": "라이트 베이지 + 카라멜",
+    "volume": "6 mL",
+    "feature": "부분 커버용 소도구. 얇고 길어서 소품 사이 세로 악센트로 쓰기 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 1300,
+    "tags": [
+      "concealer",
+      "slim",
+      "beige",
+      "wand"
+    ]
+  },
+  {
+    "imageId": "14",
+    "file": "png/14.png",
+    "category": "makeup",
+    "nameKo": "아이섀도 팔레트",
+    "nameEn": "Eyeshadow Palette",
+    "vessel": "열린 상태의 사각 팔레트 (8구 팬)",
+    "color": "웜 브라운 계열 8색",
+    "volume": "8 색",
+    "feature": "펼쳐 놓으면 색이 한 번에 보여서 사진 화면의 색 앵커 역할을 함. 컬러 하모니 점수용 핵심 아이템.",
+    "rarity": "viral",
+    "suggestedPrice": 5200,
+    "tags": [
+      "palette",
+      "eyeshadow",
+      "brown",
+      "hero"
+    ]
+  },
+  {
+    "imageId": "15",
+    "file": "png/15.png",
+    "category": "makeup",
+    "nameKo": "블러셔 팩트",
+    "nameEn": "Blusher Compact",
+    "vessel": "작고 납작한 원형 팩트",
+    "color": "코랄 핑크",
+    "volume": "9 g",
+    "feature": "볼터치용 파우더. 핑크 채도가 높아 배경이 어두울수록 잘 살아남.",
+    "rarity": "common",
+    "suggestedPrice": 1500,
+    "tags": [
+      "blush",
+      "pink",
+      "compact",
+      "cute"
+    ]
+  },
+  {
+    "imageId": "16",
+    "file": "png/16.png",
+    "category": "makeup",
+    "nameKo": "볼륨 마스카라",
+    "nameEn": "Volume Mascara",
+    "vessel": "블랙 원통 + 긴 블랙 캡",
+    "color": "매트 블랙 + 네온 핑크 포인트",
+    "volume": "10 mL",
+    "feature": "어두운 실루엣이라 밝은 배경에서 대비를 만들어 줌. 색 대비용 소품.",
+    "rarity": "popular",
+    "suggestedPrice": 1800,
+    "tags": [
+      "mascara",
+      "black",
+      "contrast",
+      "eye"
+    ]
+  },
+  {
+    "imageId": "17",
+    "file": "png/17.png",
+    "category": "makeup",
+    "nameKo": "아이라이너 펜",
+    "nameEn": "Eyeliner Pen",
+    "vessel": "아주 얇은 펜 타입",
+    "color": "차콜 블랙",
+    "volume": "0.6 g",
+    "feature": "가장 얇은 아이템. 다른 제품에 기대어 세우거나 눕혀서 선을 만드는 용도.",
+    "rarity": "common",
+    "suggestedPrice": 1000,
+    "tags": [
+      "liner",
+      "thin",
+      "black",
+      "pen"
+    ]
+  },
+  {
+    "imageId": "18",
+    "file": "png/18.png",
+    "category": "makeup",
+    "nameKo": "브로우 펜슬",
+    "nameEn": "Brow Pencil",
+    "vessel": "얇은 펜슬 + 스크류 캡",
+    "color": "웜 브라운",
+    "volume": "0.3 g",
+    "feature": "가장 저렴한 축의 소품. 초반 레벨 진열대를 채우는 용도로 적합.",
+    "rarity": "common",
+    "suggestedPrice": 700,
+    "tags": [
+      "brow",
+      "brown",
+      "cheap",
+      "pencil"
+    ]
+  },
+  {
+    "imageId": "19",
+    "file": "png/19.png",
+    "category": "makeup",
+    "nameKo": "하이라이터 스틱",
+    "nameEn": "Highlighter Stick",
+    "vessel": "짧은 트위스트업 스틱",
+    "color": "샴페인 베이지 + 골드",
+    "volume": "8 g",
+    "feature": "펄 광 스틱. 금빛 캡이 조명을 받으면 반사가 강해 광채 콘셉트 사진에 어울림.",
+    "rarity": "popular",
+    "suggestedPrice": 2000,
+    "tags": [
+      "highlighter",
+      "gold",
+      "stick",
+      "glow"
+    ]
+  },
+  {
+    "imageId": "20",
+    "file": "png/20.png",
+    "category": "makeup",
+    "nameKo": "메이크업 픽서",
+    "nameEn": "Makeup Fixer",
+    "vessel": "반투명 스프레이 보틀",
+    "color": "라이트 블루 + 네이비",
+    "volume": "100 mL",
+    "feature": "메이크업 고정 스프레이. 미스트(08)와 실루엣이 비슷해서 두 개를 나란히 두면 세트처럼 보임.",
+    "rarity": "common",
+    "suggestedPrice": 1200,
+    "tags": [
+      "fixer",
+      "spray",
+      "blue",
+      "finish"
+    ]
+  },
+  {
+    "imageId": "21",
+    "file": "png/21.png",
+    "category": "lip",
+    "nameKo": "워터 글로우 립틴트",
+    "nameEn": "Water Glow Lip Tint",
+    "vessel": "투명 미니 튜브(내용물이 보임) + 파스텔 핑크 캡",
+    "color": "형광기 도는 핑크",
+    "volume": "4 g",
+    "feature": "가장 K-뷰티다운 대표 아이템. 채도가 높아 어떤 배경에서도 시선이 먼저 감. 바이럴 후보 1순위.",
+    "rarity": "viral",
+    "suggestedPrice": 1200,
+    "tags": [
+      "tint",
+      "pink",
+      "kbeauty",
+      "viral"
+    ]
+  },
+  {
+    "imageId": "22",
+    "file": "png/22.png",
+    "category": "lip",
+    "nameKo": "벨벳 매트 틴트",
+    "nameEn": "Velvet Matte Tint",
+    "vessel": "무광 딥레드 튜브",
+    "color": "딥 레드 (매트)",
+    "volume": "4 g",
+    "feature": "광 없는 매트 마감. 21번과 나란히 두면 광/무광 대비가 생김.",
+    "rarity": "popular",
+    "suggestedPrice": 1100,
+    "tags": [
+      "tint",
+      "red",
+      "matte",
+      "bold"
+    ]
+  },
+  {
+    "imageId": "23",
+    "file": "png/23.png",
+    "category": "lip",
+    "nameKo": "젤리 립밤",
+    "nameEn": "Jelly Lip Balm",
+    "vessel": "짧고 통통한 반투명 튜브",
+    "color": "파스텔 핑크",
+    "volume": "3.5 g",
+    "feature": "가볍고 저렴한 데일리템. 키가 작아 앞줄 배치용.",
+    "rarity": "common",
+    "suggestedPrice": 700,
+    "tags": [
+      "balm",
+      "pastel",
+      "daily",
+      "small"
+    ]
+  },
+  {
+    "imageId": "24",
+    "file": "png/24.png",
+    "category": "lip",
+    "nameKo": "새틴 립스틱",
+    "nameEn": "Satin Lipstick",
+    "vessel": "골드 케이스 + 뚜껑 열린 사선 립 벌릿",
+    "color": "골드 케이스 + 로즈 레드 발색",
+    "volume": "3.4 g",
+    "feature": "뚜껑이 열려 립 색이 보이는 상태. 럭셔리 톤이라 고급 배경(대리석·벨벳)과 잘 맞음.",
+    "rarity": "rare",
+    "suggestedPrice": 3400,
+    "tags": [
+      "lipstick",
+      "gold",
+      "luxury",
+      "red"
+    ]
+  },
+  {
+    "imageId": "25",
+    "file": "png/25.png",
+    "category": "lip",
+    "nameKo": "립 글로스",
+    "nameEn": "Lip Gloss",
+    "vessel": "투명 완드 튜브 + 도톰한 캡",
+    "color": "클리어 핑크",
+    "volume": "5 mL",
+    "feature": "투명감이 큰 아이템. 빛이 통과해 배경 색을 살짝 머금음.",
+    "rarity": "common",
+    "suggestedPrice": 1000,
+    "tags": [
+      "gloss",
+      "clear",
+      "pink",
+      "wand"
+    ]
+  },
+  {
+    "imageId": "26",
+    "file": "png/26.png",
+    "category": "lip",
+    "nameKo": "립 오일",
+    "nameEn": "Lip Oil",
+    "vessel": "투명 완드 튜브 + 앰버 캡",
+    "color": "허니 오렌지",
+    "volume": "6 mL",
+    "feature": "따뜻한 톤의 립 케어. 웜톤 배경/가을 콘셉트에서 점수가 잘 나옴.",
+    "rarity": "popular",
+    "suggestedPrice": 1600,
+    "tags": [
+      "oil",
+      "honey",
+      "care",
+      "warm"
+    ]
+  },
+  {
+    "imageId": "27",
+    "file": "png/27.png",
+    "category": "lip",
+    "nameKo": "립 슬리핑 마스크",
+    "nameEn": "Lip Sleeping Mask",
+    "vessel": "작고 동그란 핑크 자르",
+    "color": "베리 핑크",
+    "volume": "20 g",
+    "feature": "밤에 바르는 립 팩. 동그란 실루엣이라 각진 제품 사이에서 리듬을 만들어 줌.",
+    "rarity": "popular",
+    "suggestedPrice": 2000,
+    "tags": [
+      "lip",
+      "jar",
+      "night",
+      "berry"
+    ]
+  },
+  {
+    "imageId": "28",
+    "file": "png/28.png",
+    "category": "lip",
+    "nameKo": "립 라이너",
+    "nameEn": "Lip Liner",
+    "vessel": "얇은 펜슬 타입",
+    "color": "로즈 우드",
+    "volume": "0.3 g",
+    "feature": "가장 얇은 립 소품. 팔레트나 립스틱 옆에 사선으로 눕히면 구도가 안정됨.",
+    "rarity": "common",
+    "suggestedPrice": 800,
+    "tags": [
+      "liner",
+      "rose",
+      "thin",
+      "pencil"
+    ]
+  },
+  {
+    "imageId": "29",
+    "file": "png/29.png",
+    "category": "lip",
+    "nameKo": "립 플럼퍼",
+    "nameEn": "Lip Plumper",
+    "vessel": "투명 완드 튜브",
+    "color": "쉬어 핑크",
+    "volume": "5 mL",
+    "feature": "볼륨감 콘셉트 립. 25번과 형태가 비슷해 세트 구성 가능.",
+    "rarity": "rare",
+    "suggestedPrice": 2600,
+    "tags": [
+      "plumper",
+      "sheer",
+      "pink",
+      "wand"
+    ]
+  },
+  {
+    "imageId": "30",
+    "file": "png/30.png",
+    "category": "lip",
+    "nameKo": "미니 립 팔레트",
+    "nameEn": "Mini Lip Palette",
+    "vessel": "열린 상태의 6구 립 팔레트",
+    "color": "핑크~레드 그라데이션 6색",
+    "volume": "6 색",
+    "feature": "립 색이 한 번에 보이는 하이라이트 아이템. 립 카테고리 미션·바이럴 트리거용.",
+    "rarity": "viral",
+    "suggestedPrice": 4800,
+    "tags": [
+      "palette",
+      "lip",
+      "red",
+      "hero"
+    ]
+  },
+  {
+    "imageId": "31",
+    "file": "png/31.png",
+    "category": "sun",
+    "nameKo": "무기자차 선크림",
+    "nameEn": "Mineral Sunscreen",
+    "vessel": "화이트 튜브 + 옐로우 플립 캡",
+    "color": "화이트 + 선 옐로우",
+    "volume": "50 mL",
+    "feature": "선케어 카테고리의 기본형. 노란 캡이 카테고리 식별 색 역할을 함.",
+    "rarity": "common",
+    "suggestedPrice": 1300,
+    "tags": [
+      "sunscreen",
+      "spf",
+      "white",
+      "tube"
+    ]
+  },
+  {
+    "imageId": "32",
+    "file": "png/32.png",
+    "category": "sun",
+    "nameKo": "톤업 선크림",
+    "nameEn": "Tone-up Sunscreen",
+    "vessel": "핑크 튜브 + 로즈 캡",
+    "color": "베이비 핑크",
+    "volume": "50 mL",
+    "feature": "바르면 화사해지는 톤업 타입. 핑크 계열 배경에서 톤 통일감이 좋음.",
+    "rarity": "popular",
+    "suggestedPrice": 1700,
+    "tags": [
+      "toneup",
+      "pink",
+      "spf",
+      "tube"
+    ]
+  },
+  {
+    "imageId": "33",
+    "file": "png/33.png",
+    "category": "sun",
+    "nameKo": "선스틱",
+    "nameEn": "Sun Stick",
+    "vessel": "트위스트업 스틱 + 옐로우 캡",
+    "color": "화이트 + 옐로우",
+    "volume": "20 g",
+    "feature": "덧바르기용 휴대 선케어. 여행·야외 콘셉트에 딱 맞는 소품.",
+    "rarity": "popular",
+    "suggestedPrice": 1900,
+    "tags": [
+      "sunstick",
+      "travel",
+      "yellow",
+      "outdoor"
+    ]
+  },
+  {
+    "imageId": "34",
+    "file": "png/34.png",
+    "category": "sun",
+    "nameKo": "선 쿠션",
+    "nameEn": "Sun Cushion",
+    "vessel": "노란 원형 쿠션 컴팩트",
+    "color": "선 옐로우",
+    "volume": "15 g",
+    "feature": "메이크업 위 덧바르는 선쿠션. 노란 원형이라 화면에서 가장 강한 카테고리 신호를 냄.",
+    "rarity": "rare",
+    "suggestedPrice": 3000,
+    "tags": [
+      "cushion",
+      "spf",
+      "yellow",
+      "round"
+    ]
+  },
+  {
+    "imageId": "35",
+    "file": "png/35.png",
+    "category": "sun",
+    "nameKo": "선 세럼",
+    "nameEn": "Sun Serum",
+    "vessel": "크림 아이보리 보틀 + 골드 펌프",
+    "color": "아이보리 + 골드",
+    "volume": "50 mL",
+    "feature": "세럼처럼 발리는 얇은 선케어. 스킨케어(07)와 나란히 두면 루틴 라인업처럼 보임.",
+    "rarity": "popular",
+    "suggestedPrice": 2400,
+    "tags": [
+      "serum",
+      "spf",
+      "ivory",
+      "pump"
+    ]
+  },
+  {
+    "imageId": "36",
+    "file": "png/36.png",
+    "category": "sun",
+    "nameKo": "선 스프레이",
+    "nameEn": "Sun Spray",
+    "vessel": "반투명 보틀 + 옐로우 스프레이 헤드",
+    "color": "아이스 블루 + 옐로우",
+    "volume": "150 mL",
+    "feature": "머리 위에도 뿌리는 스프레이 타입. 키가 커서 뒷줄 실루엣 담당.",
+    "rarity": "common",
+    "suggestedPrice": 1500,
+    "tags": [
+      "spray",
+      "spf",
+      "blue",
+      "tall"
+    ]
+  },
+  {
+    "imageId": "37",
+    "file": "png/37.png",
+    "category": "sun",
+    "nameKo": "선 젤",
+    "nameEn": "Sun Gel",
+    "vessel": "투명감 있는 민트 자르",
+    "color": "쿨 민트",
+    "volume": "70 mL",
+    "feature": "시원한 젤 제형. 여름·워터 콘셉트 배경과 조합이 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 1400,
+    "tags": [
+      "gel",
+      "summer",
+      "mint",
+      "jar"
+    ]
+  },
+  {
+    "imageId": "38",
+    "file": "png/38.png",
+    "category": "sun",
+    "nameKo": "저자극 선크림",
+    "nameEn": "Gentle Sunscreen",
+    "vessel": "라이트 블루 튜브 + 하늘색 캡",
+    "color": "파우더 블루",
+    "volume": "40 mL",
+    "feature": "민감 피부용 콘셉트. 채도가 낮아 다른 제품을 방해하지 않는 서브 아이템.",
+    "rarity": "common",
+    "suggestedPrice": 1500,
+    "tags": [
+      "gentle",
+      "spf",
+      "blue",
+      "soft"
+    ]
+  },
+  {
+    "imageId": "39",
+    "file": "png/39.png",
+    "category": "sun",
+    "nameKo": "선 파우더 팩트",
+    "nameEn": "Sun Powder Pact",
+    "vessel": "베이지 원형 팩트",
+    "color": "샌드 베이지",
+    "volume": "12 g",
+    "feature": "메이크업 위 덧바르는 파우더형 선케어. 톤이 차분해 배경 대비 조절용.",
+    "rarity": "popular",
+    "suggestedPrice": 2200,
+    "tags": [
+      "powder",
+      "spf",
+      "beige",
+      "compact"
+    ]
+  },
+  {
+    "imageId": "40",
+    "file": "png/40.png",
+    "category": "sun",
+    "nameKo": "선 밤",
+    "nameEn": "Sun Balm",
+    "vessel": "작은 원형 밤 자르",
+    "color": "허니 베이지",
+    "volume": "30 g",
+    "feature": "고체 밤 타입. 작고 낮아 다른 제품 앞의 디테일 소품으로 쓰기 좋음.",
+    "rarity": "rare",
+    "suggestedPrice": 2800,
+    "tags": [
+      "balm",
+      "spf",
+      "honey",
+      "small"
+    ]
+  },
+  {
+    "imageId": "41",
+    "file": "png/41.png",
+    "category": "mask",
+    "nameKo": "수분 시트마스크",
+    "nameEn": "Hydrating Sheet Mask",
+    "vessel": "은박 느낌의 사각 파우치 (상단 절취선)",
+    "color": "아쿠아 블루",
+    "volume": "1 매",
+    "feature": "가장 흔한 기본 시트마스크. 평면이라 배경처럼 뒤에 세워 두기 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 600,
+    "tags": [
+      "sheet",
+      "hydration",
+      "blue",
+      "basic"
+    ]
+  },
+  {
+    "imageId": "42",
+    "file": "png/42.png",
+    "category": "mask",
+    "nameKo": "진정 시카 마스크",
+    "nameEn": "Cica Calming Mask",
+    "vessel": "그린 파우치",
+    "color": "허브 그린",
+    "volume": "1 매",
+    "feature": "자극받은 피부 진정 콘셉트. 그린 톤이라 식물 소품과 궁합이 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 700,
+    "tags": [
+      "cica",
+      "calm",
+      "green",
+      "sheet"
+    ]
+  },
+  {
+    "imageId": "43",
+    "file": "png/43.png",
+    "category": "mask",
+    "nameKo": "브라이트닝 마스크",
+    "nameEn": "Brightening Mask",
+    "vessel": "옐로우 파우치",
+    "color": "레몬 옐로우",
+    "volume": "1 매",
+    "feature": "화사함 콘셉트. 밝은 노랑이라 어두운 배경에서 강한 포인트가 됨.",
+    "rarity": "popular",
+    "suggestedPrice": 900,
+    "tags": [
+      "bright",
+      "yellow",
+      "sheet",
+      "pop"
+    ]
+  },
+  {
+    "imageId": "44",
+    "file": "png/44.png",
+    "category": "mask",
+    "nameKo": "콜라겐 탄력 마스크",
+    "nameEn": "Collagen Firming Mask",
+    "vessel": "퍼플 파우치",
+    "color": "라일락 퍼플",
+    "volume": "1 매",
+    "feature": "탄력 케어 콘셉트. 보라 계열이 드물어 색 다양성 점수에 유리.",
+    "rarity": "popular",
+    "suggestedPrice": 1000,
+    "tags": [
+      "collagen",
+      "purple",
+      "firming",
+      "sheet"
+    ]
+  },
+  {
+    "imageId": "45",
+    "file": "png/45.png",
+    "category": "mask",
+    "nameKo": "마스크 10매 박스",
+    "nameEn": "Mask Box (10 sheets)",
+    "vessel": "입체감 있는 종이 박스",
+    "color": "화이트 + 블루 포인트",
+    "volume": "10 매",
+    "feature": "대용량 박스. 부피가 커서 뒷배경 벽처럼 쓰거나 쌓기 좋음.",
+    "rarity": "popular",
+    "suggestedPrice": 4500,
+    "tags": [
+      "box",
+      "bulk",
+      "white",
+      "stack"
+    ]
+  },
+  {
+    "imageId": "46",
+    "file": "png/46.png",
+    "category": "mask",
+    "nameKo": "클레이 워시오프 팩",
+    "nameEn": "Clay Wash-off Pack",
+    "vessel": "넓은 통 + 다크 그레이 리드",
+    "color": "클레이 베이지 + 차콜",
+    "volume": "100 mL",
+    "feature": "모공 케어 클레이팩. 채도 낮은 흙색이라 파스텔 제품들과 대비를 만듦.",
+    "rarity": "common",
+    "suggestedPrice": 1600,
+    "tags": [
+      "clay",
+      "pore",
+      "beige",
+      "tub"
+    ]
+  },
+  {
+    "imageId": "47",
+    "file": "png/47.png",
+    "category": "mask",
+    "nameKo": "슬리핑 팩",
+    "nameEn": "Sleeping Pack",
+    "vessel": "라운드 자르 + 블루 리드",
+    "color": "미드나잇 블루 + 라벤더",
+    "volume": "80 mL",
+    "feature": "밤 콘셉트 수면팩. 야간·침실 배경과 테마 일치도가 높음.",
+    "rarity": "rare",
+    "suggestedPrice": 2900,
+    "tags": [
+      "sleeping",
+      "night",
+      "blue",
+      "jar"
+    ]
+  },
+  {
+    "imageId": "48",
+    "file": "png/48.png",
+    "category": "mask",
+    "nameKo": "하이드로겔 아이패치",
+    "nameEn": "Hydrogel Eye Patch",
+    "vessel": "동그란 아이패치 통 + 골드 리드",
+    "color": "골드 아이보리",
+    "volume": "60 매",
+    "feature": "눈가 패치 통. 금색 뚜껑이 조명 반사를 잘 받아 럭셔리 연출에 유리.",
+    "rarity": "rare",
+    "suggestedPrice": 3300,
+    "tags": [
+      "eyepatch",
+      "gold",
+      "tub",
+      "luxury"
+    ]
+  },
+  {
+    "imageId": "49",
+    "file": "png/49.png",
+    "category": "mask",
+    "nameKo": "코팩",
+    "nameEn": "Nose Pack",
+    "vessel": "작은 파우치",
+    "color": "화이트 블루",
+    "volume": "3 매",
+    "feature": "가장 작고 저렴한 마스크류. 소품 틈새를 채우는 용도.",
+    "rarity": "common",
+    "suggestedPrice": 500,
+    "tags": [
+      "nose",
+      "small",
+      "cheap",
+      "pouch"
+    ]
+  },
+  {
+    "imageId": "50",
+    "file": "png/50.png",
+    "category": "mask",
+    "nameKo": "모델링 팩",
+    "nameEn": "Modeling Pack",
+    "vessel": "핑크 종이 박스",
+    "color": "로즈 핑크",
+    "volume": "4 회",
+    "feature": "홈케어 스파 콘셉트. 45번 박스와 같이 두면 진열대처럼 보임.",
+    "rarity": "popular",
+    "suggestedPrice": 2100,
+    "tags": [
+      "modeling",
+      "spa",
+      "pink",
+      "box"
+    ]
+  },
+  {
+    "imageId": "51",
+    "file": "png/51.png",
+    "category": "hair",
+    "nameKo": "손상케어 샴푸",
+    "nameEn": "Damage Care Shampoo",
+    "vessel": "가장 큰 원통 보틀 + 화이트 캡",
+    "color": "라이트 블루",
+    "volume": "500 mL",
+    "feature": "화면에서 가장 큰 축의 제품. 뒷줄 중앙에 두면 전체 구도의 기둥이 됨.",
+    "rarity": "common",
+    "suggestedPrice": 1800,
+    "tags": [
+      "shampoo",
+      "big",
+      "blue",
+      "anchor"
+    ]
+  },
+  {
+    "imageId": "52",
+    "file": "png/52.png",
+    "category": "hair",
+    "nameKo": "단백질 트리트먼트",
+    "nameEn": "Protein Treatment",
+    "vessel": "큰 원통 보틀 + 브라운 캡",
+    "color": "밀크 베이지 + 브라운",
+    "volume": "500 mL",
+    "feature": "51번과 세트로 쓰는 짝. 두 개를 나란히 두면 욕실 라인업 완성.",
+    "rarity": "common",
+    "suggestedPrice": 2000,
+    "tags": [
+      "treatment",
+      "beige",
+      "pair",
+      "big"
+    ]
+  },
+  {
+    "imageId": "53",
+    "file": "png/53.png",
+    "category": "hair",
+    "nameKo": "헤어 에센스",
+    "nameEn": "Hair Essence",
+    "vessel": "피치 보틀 + 펌프",
+    "color": "피치 코랄",
+    "volume": "100 mL",
+    "feature": "머릿결 마무리용. 중간 키라 앞뒤 어느 줄에도 배치 가능.",
+    "rarity": "popular",
+    "suggestedPrice": 2300,
+    "tags": [
+      "essence",
+      "peach",
+      "pump",
+      "hair"
+    ]
+  },
+  {
+    "imageId": "54",
+    "file": "png/54.png",
+    "category": "hair",
+    "nameKo": "헤어 오일",
+    "nameEn": "Hair Oil",
+    "vessel": "투명 유리 보틀 + 다크 우드 캡",
+    "color": "앰버 골드",
+    "volume": "80 mL",
+    "feature": "9번 페이셜 오일과 색이 통일됨. 골드 톤 세트 구성용.",
+    "rarity": "rare",
+    "suggestedPrice": 3100,
+    "tags": [
+      "oil",
+      "gold",
+      "glass",
+      "shine"
+    ]
+  },
+  {
+    "imageId": "55",
+    "file": "png/55.png",
+    "category": "hair",
+    "nameKo": "드라이 샴푸",
+    "nameEn": "Dry Shampoo",
+    "vessel": "실버 스프레이 캔형 보틀",
+    "color": "실버 그레이",
+    "volume": "150 mL",
+    "feature": "무채색 제품. 화려한 제품들 사이에서 시각적 쉼표 역할.",
+    "rarity": "popular",
+    "suggestedPrice": 2000,
+    "tags": [
+      "dryshampoo",
+      "silver",
+      "spray",
+      "neutral"
+    ]
+  },
+  {
+    "imageId": "56",
+    "file": "png/56.png",
+    "category": "hair",
+    "nameKo": "헤어팩 튜브",
+    "nameEn": "Hair Pack",
+    "vessel": "굵은 퍼플 튜브",
+    "color": "라벤더 퍼플",
+    "volume": "200 mL",
+    "feature": "주 1~2회 집중 케어. 굵은 튜브라 부피감이 있음.",
+    "rarity": "common",
+    "suggestedPrice": 1700,
+    "tags": [
+      "pack",
+      "purple",
+      "tube",
+      "care"
+    ]
+  },
+  {
+    "imageId": "57",
+    "file": "png/57.png",
+    "category": "hair",
+    "nameKo": "두피 토닉",
+    "nameEn": "Scalp Tonic",
+    "vessel": "민트 그린 스프레이 보틀",
+    "color": "허브 민트",
+    "volume": "120 mL",
+    "feature": "두피 케어 콘셉트. 그린 계열이 필요한 구도에서 41·42번과 묶기 좋음.",
+    "rarity": "popular",
+    "suggestedPrice": 2500,
+    "tags": [
+      "scalp",
+      "green",
+      "spray",
+      "tonic"
+    ]
+  },
+  {
+    "imageId": "58",
+    "file": "png/58.png",
+    "category": "hair",
+    "nameKo": "헤어 미스트",
+    "nameEn": "Hair Mist",
+    "vessel": "핑크 반투명 스프레이 보틀",
+    "color": "블러시 핑크",
+    "volume": "100 mL",
+    "feature": "향이 나는 헤어 미스트. 향수(76)와 카테고리를 넘나드는 연출 가능.",
+    "rarity": "popular",
+    "suggestedPrice": 1900,
+    "tags": [
+      "mist",
+      "pink",
+      "scent",
+      "spray"
+    ]
+  },
+  {
+    "imageId": "59",
+    "file": "png/59.png",
+    "category": "hair",
+    "nameKo": "헤어 왁스",
+    "nameEn": "Hair Wax",
+    "vessel": "다크 차콜 자르 + 골드 리드",
+    "color": "차콜 + 골드",
+    "volume": "80 g",
+    "feature": "화면에서 가장 어두운 아이템 중 하나. 밝은 배경에서 무게중심을 잡아 줌.",
+    "rarity": "rare",
+    "suggestedPrice": 2700,
+    "tags": [
+      "wax",
+      "dark",
+      "gold",
+      "styling"
+    ]
+  },
+  {
+    "imageId": "60",
+    "file": "png/60.png",
+    "category": "hair",
+    "nameKo": "헤어 앰플 스틱 박스",
+    "nameEn": "Hair Ampoule Sticks",
+    "vessel": "슬림한 종이 박스",
+    "color": "페일 라벤더",
+    "volume": "14 포",
+    "feature": "1회용 앰플 스틱 묶음. 박스류(45·50)와 함께 쌓아 두면 쇼핑백 느낌이 남.",
+    "rarity": "popular",
+    "suggestedPrice": 2600,
+    "tags": [
+      "ampoule",
+      "box",
+      "lavender",
+      "stack"
+    ]
+  },
+  {
+    "imageId": "61",
+    "file": "png/61.png",
+    "category": "body",
+    "nameKo": "바디워시",
+    "nameEn": "Body Wash",
+    "vessel": "큰 원통 보틀 + 화이트 펌프 캡",
+    "color": "아쿠아 화이트",
+    "volume": "500 mL",
+    "feature": "샴푸(51)와 함께 욕실 세트를 만드는 대형 아이템.",
+    "rarity": "common",
+    "suggestedPrice": 1700,
+    "tags": [
+      "wash",
+      "big",
+      "aqua",
+      "bath"
+    ]
+  },
+  {
+    "imageId": "62",
+    "file": "png/62.png",
+    "category": "body",
+    "nameKo": "바디로션",
+    "nameEn": "Body Lotion",
+    "vessel": "크림 화이트 보틀 + 베이지 펌프",
+    "color": "크림 아이보리",
+    "volume": "400 mL",
+    "feature": "부드러운 아이보리 톤. 배경이 강할 때 중화용으로 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 1600,
+    "tags": [
+      "lotion",
+      "ivory",
+      "pump",
+      "daily"
+    ]
+  },
+  {
+    "imageId": "63",
+    "file": "png/63.png",
+    "category": "body",
+    "nameKo": "바디 스크럽",
+    "nameEn": "Body Scrub",
+    "vessel": "넓은 자르 + 브라운 리드",
+    "color": "슈가 베이지",
+    "volume": "250 g",
+    "feature": "알갱이 있는 스크럽. 낮고 넓어 앞줄 채우기용.",
+    "rarity": "popular",
+    "suggestedPrice": 2200,
+    "tags": [
+      "scrub",
+      "beige",
+      "jar",
+      "spa"
+    ]
+  },
+  {
+    "imageId": "64",
+    "file": "png/64.png",
+    "category": "body",
+    "nameKo": "핸드크림",
+    "nameEn": "Hand Cream",
+    "vessel": "작은 핑크 튜브",
+    "color": "로즈 핑크",
+    "volume": "50 mL",
+    "feature": "가장 대중적인 선물템. 작아서 여러 개 늘어놓기에 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 800,
+    "tags": [
+      "hand",
+      "pink",
+      "gift",
+      "small"
+    ]
+  },
+  {
+    "imageId": "65",
+    "file": "png/65.png",
+    "category": "body",
+    "nameKo": "바디 미스트",
+    "nameEn": "Body Mist",
+    "vessel": "반투명 퍼플 스프레이 보틀",
+    "color": "라일락",
+    "volume": "200 mL",
+    "feature": "향 콘셉트 바디 제품. 향수 카테고리와 시각적으로 이어짐.",
+    "rarity": "popular",
+    "suggestedPrice": 2100,
+    "tags": [
+      "mist",
+      "lilac",
+      "scent",
+      "spray"
+    ]
+  },
+  {
+    "imageId": "66",
+    "file": "png/66.png",
+    "category": "body",
+    "nameKo": "바디 오일",
+    "nameEn": "Body Oil",
+    "vessel": "투명 유리 보틀 + 다크 펌프",
+    "color": "골든 앰버",
+    "volume": "150 mL",
+    "feature": "9·54번과 함께 '골드 오일 3종' 세트로 묶을 수 있음.",
+    "rarity": "rare",
+    "suggestedPrice": 3000,
+    "tags": [
+      "oil",
+      "gold",
+      "glass",
+      "spa"
+    ]
+  },
+  {
+    "imageId": "67",
+    "file": "png/67.png",
+    "category": "body",
+    "nameKo": "데오드란트 스틱",
+    "nameEn": "Deodorant Stick",
+    "vessel": "트위스트업 스틱 + 블루 캡",
+    "color": "쿨 화이트 블루",
+    "volume": "60 g",
+    "feature": "선스틱(33)과 실루엣이 같아 색으로 구분되는 아이템.",
+    "rarity": "common",
+    "suggestedPrice": 1200,
+    "tags": [
+      "deo",
+      "blue",
+      "stick",
+      "fresh"
+    ]
+  },
+  {
+    "imageId": "68",
+    "file": "png/68.png",
+    "category": "body",
+    "nameKo": "풋 크림",
+    "nameEn": "Foot Cream",
+    "vessel": "민트 그린 튜브",
+    "color": "프레시 민트",
+    "volume": "100 mL",
+    "feature": "발 전용 케어. 차분한 민트라 그린 계열 구도 보강용.",
+    "rarity": "common",
+    "suggestedPrice": 1000,
+    "tags": [
+      "foot",
+      "mint",
+      "tube",
+      "care"
+    ]
+  },
+  {
+    "imageId": "69",
+    "file": "png/69.png",
+    "category": "body",
+    "nameKo": "천연 비누바",
+    "nameEn": "Natural Soap Bar",
+    "vessel": "모서리가 둥근 고체 비누바",
+    "color": "오트밀 베이지",
+    "volume": "100 g",
+    "feature": "유일한 고체 비누 형태. 눕혀서 앞줄에 두면 바닥 라인이 안정됨.",
+    "rarity": "popular",
+    "suggestedPrice": 1400,
+    "tags": [
+      "soap",
+      "solid",
+      "natural",
+      "beige"
+    ]
+  },
+  {
+    "imageId": "70",
+    "file": "png/70.png",
+    "category": "body",
+    "nameKo": "바디 버터",
+    "nameEn": "Body Butter",
+    "vessel": "두툼한 원형 자르",
+    "color": "바닐라 크림",
+    "volume": "200 g",
+    "feature": "겨울 콘셉트 고보습 제품. 따뜻한 톤 배경과 잘 맞음.",
+    "rarity": "popular",
+    "suggestedPrice": 2400,
+    "tags": [
+      "butter",
+      "vanilla",
+      "winter",
+      "jar"
+    ]
+  },
+  {
+    "imageId": "71",
+    "file": "png/71.png",
+    "category": "perfume",
+    "nameKo": "플로럴 오 드 퍼퓸",
+    "nameEn": "Floral Eau de Parfum",
+    "vessel": "각진 유리 향수병 + 골드 캡, 하단에 향료 액체가 비침",
+    "color": "로즈 핑크 + 골드",
+    "volume": "50 mL",
+    "feature": "향수 카테고리의 대표 아이템. 유리+골드 조합이라 조명 반사가 가장 화려함.",
+    "rarity": "viral",
+    "suggestedPrice": 6500,
+    "tags": [
+      "perfume",
+      "floral",
+      "gold",
+      "hero"
+    ]
+  },
+  {
+    "imageId": "72",
+    "file": "png/72.png",
+    "category": "perfume",
+    "nameKo": "우디 오 드 뚜왈렛",
+    "nameEn": "Woody Eau de Toilette",
+    "vessel": "앰버 글라스 + 다크 우드 캡",
+    "color": "앰버 브라운 + 다크",
+    "volume": "50 mL",
+    "feature": "묵직한 남성적 톤. 어두운 배경에서 고급스러운 무게감을 만듦.",
+    "rarity": "rare",
+    "suggestedPrice": 5800,
+    "tags": [
+      "perfume",
+      "woody",
+      "amber",
+      "dark"
+    ]
+  },
+  {
+    "imageId": "73",
+    "file": "png/73.png",
+    "category": "perfume",
+    "nameKo": "시트러스 코롱",
+    "nameEn": "Citrus Cologne",
+    "vessel": "라이트 그린 유리 + 화이트 캡",
+    "color": "라임 그린",
+    "volume": "50 mL",
+    "feature": "상큼한 여름 향 콘셉트. 밝은 배경에서 청량감을 담당.",
+    "rarity": "popular",
+    "suggestedPrice": 4200,
+    "tags": [
+      "perfume",
+      "citrus",
+      "green",
+      "summer"
+    ]
+  },
+  {
+    "imageId": "74",
+    "file": "png/74.png",
+    "category": "perfume",
+    "nameKo": "머스크 오 드 퍼퓸",
+    "nameEn": "Musk Eau de Parfum",
+    "vessel": "클리어 글라스 + 블랙 캡",
+    "color": "클리어 + 블랙",
+    "volume": "50 mL",
+    "feature": "가장 미니멀한 향수. 배경색을 그대로 투과시켜 어떤 테마에도 붙음.",
+    "rarity": "rare",
+    "suggestedPrice": 5200,
+    "tags": [
+      "perfume",
+      "musk",
+      "clear",
+      "minimal"
+    ]
+  },
+  {
+    "imageId": "75",
+    "file": "png/75.png",
+    "category": "perfume",
+    "nameKo": "롤온 퍼퓸",
+    "nameEn": "Roll-on Perfume",
+    "vessel": "작은 유리 롤온 + 볼 노즐",
+    "color": "피치 앰버",
+    "volume": "10 mL",
+    "feature": "가장 작은 향수. 큰 향수병 옆에 두면 크기 대비가 생겨 구도가 살아남.",
+    "rarity": "popular",
+    "suggestedPrice": 2600,
+    "tags": [
+      "rollon",
+      "mini",
+      "peach",
+      "portable"
+    ]
+  },
+  {
+    "imageId": "76",
+    "file": "png/76.png",
+    "category": "perfume",
+    "nameKo": "퍼퓸 미스트",
+    "nameEn": "Perfume Mist",
+    "vessel": "핑크 반투명 스프레이 보틀",
+    "color": "스위트 핑크",
+    "volume": "100 mL",
+    "feature": "부담 없는 데일리 향. 헤어 미스트(58)와 형태가 같아 세트 연출 가능.",
+    "rarity": "common",
+    "suggestedPrice": 1500,
+    "tags": [
+      "mist",
+      "pink",
+      "daily",
+      "sweet"
+    ]
+  },
+  {
+    "imageId": "77",
+    "file": "png/77.png",
+    "category": "perfume",
+    "nameKo": "헤어 퍼퓸",
+    "nameEn": "Hair Perfume",
+    "vessel": "슬림한 퍼플 스프레이 보틀",
+    "color": "바이올렛",
+    "volume": "80 mL",
+    "feature": "머리에 뿌리는 향 제품. 헤어·향수 두 카테고리 미션에 모두 쓸 수 있는 성격.",
+    "rarity": "popular",
+    "suggestedPrice": 2300,
+    "tags": [
+      "hair",
+      "perfume",
+      "violet",
+      "crossover"
+    ]
+  },
+  {
+    "imageId": "78",
+    "file": "png/78.png",
+    "category": "perfume",
+    "nameKo": "고체 향수",
+    "nameEn": "Solid Perfume",
+    "vessel": "손바닥 크기 골드 케이스",
+    "color": "샴페인 골드",
+    "volume": "8 g",
+    "feature": "휴대용 고체 향수. 가장 낮은 실루엣이라 앞줄 장식용으로 알맞음.",
+    "rarity": "rare",
+    "suggestedPrice": 3400,
+    "tags": [
+      "solid",
+      "gold",
+      "mini",
+      "portable"
+    ]
+  },
+  {
+    "imageId": "79",
+    "file": "png/79.png",
+    "category": "perfume",
+    "nameKo": "미니어처 향수 세트",
+    "nameEn": "Miniature Perfume Set",
+    "vessel": "선물용 종이 박스",
+    "color": "페일 퍼플",
+    "volume": "5종",
+    "feature": "선물 세트 콘셉트. 하울 사진에서 '샀다' 느낌을 강하게 주는 아이템.",
+    "rarity": "viral",
+    "suggestedPrice": 7200,
+    "tags": [
+      "set",
+      "gift",
+      "purple",
+      "box"
+    ]
+  },
+  {
+    "imageId": "80",
+    "file": "png/80.png",
+    "category": "perfume",
+    "nameKo": "바디 퍼퓸 미스트",
+    "nameEn": "Body Perfume Mist",
+    "vessel": "큰 민트 스프레이 보틀",
+    "color": "민트 그린",
+    "volume": "200 mL",
+    "feature": "향수 중 가장 큰 실루엣. 뒷줄에서 향수 라인의 키를 담당.",
+    "rarity": "common",
+    "suggestedPrice": 1800,
+    "tags": [
+      "body",
+      "mist",
+      "mint",
+      "tall"
+    ]
+  },
+  {
+    "imageId": "81",
+    "file": "png/81.png",
+    "category": "snack",
+    "nameKo": "다이어트 젤리 스틱",
+    "nameEn": "Diet Jelly Sticks",
+    "vessel": "핑크 종이 박스",
+    "color": "스트로베리 핑크",
+    "volume": "14 포",
+    "feature": "매장 계산대 옆 인기 코너 아이템. 뷰티 제품 사이에 두면 '한국 편의점' 감성이 남.",
+    "rarity": "common",
+    "suggestedPrice": 900,
+    "tags": [
+      "jelly",
+      "diet",
+      "pink",
+      "box"
+    ]
+  },
+  {
+    "imageId": "82",
+    "file": "png/82.png",
+    "category": "snack",
+    "nameKo": "곤약 젤리 파우치",
+    "nameEn": "Konjac Jelly Pouch",
+    "vessel": "스탠딩 파우치",
+    "color": "애플 그린",
+    "volume": "150 g",
+    "feature": "저칼로리 간식. 파우치라 시트마스크(41~44)와 형태가 같아 섞어 배치하기 좋음.",
+    "rarity": "common",
+    "suggestedPrice": 700,
+    "tags": [
+      "konjac",
+      "green",
+      "pouch",
+      "snack"
+    ]
+  },
+  {
+    "imageId": "83",
+    "file": "png/83.png",
+    "category": "snack",
+    "nameKo": "프로틴 쉐이크",
+    "nameEn": "Protein Shake",
+    "vessel": "작은 병 + 브라운 스크류 캡",
+    "color": "밀크 초코 베이지",
+    "volume": "250 mL",
+    "feature": "운동 콘셉트 음료. 음료 카테고리에서 가장 무게감 있는 톤.",
+    "rarity": "popular",
+    "suggestedPrice": 1600,
+    "tags": [
+      "protein",
+      "drink",
+      "brown",
+      "fitness"
+    ]
+  },
+  {
+    "imageId": "84",
+    "file": "png/84.png",
+    "category": "snack",
+    "nameKo": "단백질 바",
+    "nameEn": "Protein Bar",
+    "vessel": "가로로 긴 플로우랩 포장",
+    "color": "다크 초콜릿 브라운",
+    "volume": "40 g",
+    "feature": "유일한 가로 장방형 아이템. 눕혀서 다른 제품 아래 깔면 층이 생김.",
+    "rarity": "common",
+    "suggestedPrice": 800,
+    "tags": [
+      "bar",
+      "protein",
+      "brown",
+      "horizontal"
+    ]
+  },
+  {
+    "imageId": "85",
+    "file": "png/85.png",
+    "category": "snack",
+    "nameKo": "비타민 드링크",
+    "nameEn": "Vitamin Drink",
+    "vessel": "작은 병 + 화이트 캡",
+    "color": "오렌지",
+    "volume": "100 mL",
+    "feature": "선명한 주황이라 화면에서 색 다양성을 크게 올려 줌.",
+    "rarity": "popular",
+    "suggestedPrice": 1200,
+    "tags": [
+      "vitamin",
+      "orange",
+      "drink",
+      "pop"
+    ]
+  },
+  {
+    "imageId": "86",
+    "file": "png/86.png",
+    "category": "snack",
+    "nameKo": "콜라겐 스틱",
+    "nameEn": "Collagen Sticks",
+    "vessel": "이너뷰티용 슬림 박스",
+    "color": "로즈 핑크",
+    "volume": "30 포",
+    "feature": "먹는 뷰티 제품. 스킨케어 옆에 두면 '이너뷰티 루틴' 스토리가 생김.",
+    "rarity": "popular",
+    "suggestedPrice": 3200,
+    "tags": [
+      "collagen",
+      "innerbeauty",
+      "pink",
+      "box"
+    ]
+  },
+  {
+    "imageId": "87",
+    "file": "png/87.png",
+    "category": "snack",
+    "nameKo": "이너뷰티 정제",
+    "nameEn": "Inner Beauty Tablets",
+    "vessel": "둥근 어깨의 통 + 그린 캡",
+    "color": "화이트 + 민트",
+    "volume": "90 정",
+    "feature": "약국 감성 용기. 카테고리를 넘어 스킨케어 라인업에 섞어도 자연스러움.",
+    "rarity": "common",
+    "suggestedPrice": 2400,
+    "tags": [
+      "tablet",
+      "supplement",
+      "white",
+      "mint"
+    ]
+  },
+  {
+    "imageId": "88",
+    "file": "png/88.png",
+    "category": "snack",
+    "nameKo": "스파클링 워터",
+    "nameEn": "Sparkling Water",
+    "vessel": "알루미늄 캔 (상단 링풀)",
+    "color": "아이스 블루 + 실버",
+    "volume": "350 mL",
+    "feature": "캔 특유의 상하 곡면이 반사를 만들어 사진에서 청량감 담당.",
+    "rarity": "common",
+    "suggestedPrice": 600,
+    "tags": [
+      "can",
+      "water",
+      "blue",
+      "fresh"
+    ]
+  },
+  {
+    "imageId": "89",
+    "file": "png/89.png",
+    "category": "snack",
+    "nameKo": "콤부차 캔",
+    "nameEn": "Kombucha Can",
+    "vessel": "알루미늄 캔",
+    "color": "선셋 오렌지",
+    "volume": "350 mL",
+    "feature": "88번과 같은 실루엣, 다른 색. 두 캔을 나란히 두면 색 대비가 생김.",
+    "rarity": "popular",
+    "suggestedPrice": 1400,
+    "tags": [
+      "can",
+      "kombucha",
+      "orange",
+      "trend"
+    ]
+  },
+  {
+    "imageId": "90",
+    "file": "png/90.png",
+    "category": "snack",
+    "nameKo": "견과 스낵 팩",
+    "nameEn": "Nut Snack Pack",
+    "vessel": "작은 스탠딩 파우치",
+    "color": "웜 브라운 베이지",
+    "volume": "30 g",
+    "feature": "가장 채도가 낮은 간식. 화려한 뷰티 제품들 사이의 중화용 소품.",
+    "rarity": "common",
+    "suggestedPrice": 500,
+    "tags": [
+      "nuts",
+      "brown",
+      "pouch",
+      "neutral"
+    ]
+  }
+]

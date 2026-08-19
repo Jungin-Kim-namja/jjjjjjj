@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <filter id="fBlur14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="fBlur6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="fBlur3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <linearGradient id="p45body" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#9c9da0" stop-opacity="1"/><stop offset="6%" stop-color="#c2c5c8" stop-opacity="1"/><stop offset="17%" stop-color="#f4f7fa" stop-opacity="1"/><stop offset="28%" stop-color="#f7f9fc" stop-opacity="1"/><stop offset="36%" stop-color="#f5f7fb" stop-opacity="1"/><stop offset="54%" stop-color="#f3f6fa" stop-opacity="1"/><stop offset="74%" stop-color="#dde0e4" stop-opacity="1"/><stop offset="90%" stop-color="#b4b6b9" stop-opacity="1"/><stop offset="100%" stop-color="#929496" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p45cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7f8489" stop-opacity="1"/><stop offset="10%" stop-color="#c5ccd4" stop-opacity="1"/><stop offset="24%" stop-color="#eff2f6" stop-opacity="1"/><stop offset="33%" stop-color="#e0e7ef" stop-opacity="1"/><stop offset="50%" stop-color="#dbe3ec" stop-opacity="1"/><stop offset="68%" stop-color="#b4bac2" stop-opacity="1"/><stop offset="86%" stop-color="#e3e9f0" stop-opacity="1"/><stop offset="100%" stop-color="#7b7f84" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p45acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3a5c81" stop-opacity="1"/><stop offset="6%" stop-color="#4972a1" stop-opacity="1"/><stop offset="17%" stop-color="#6898cd" stop-opacity="1"/><stop offset="28%" stop-color="#93b5db" stop-opacity="1"/><stop offset="36%" stop-color="#75a1d2" stop-opacity="1"/><stop offset="54%" stop-color="#5b8fc9" stop-opacity="1"/><stop offset="74%" stop-color="#5382b7" stop-opacity="1"/><stop offset="90%" stop-color="#436a95" stop-opacity="1"/><stop offset="100%" stop-color="#375679" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p45curve" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0a1020" stop-opacity="0.4"/><stop offset="14%" stop-color="#0a1020" stop-opacity="0.1"/><stop offset="26%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="34%" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="58%" stop-color="#0a1020" stop-opacity="0"/><stop offset="82%" stop-color="#0a1020" stop-opacity="0.16"/><stop offset="100%" stop-color="#0a1020" stop-opacity="0.42"/></linearGradient>
+    <clipPath id="p45clip"><rect x="149" y="194" width="214" height="254" rx="4"/></clipPath>
+  </defs>
+
+  <ellipse cx="256" cy="458" rx="163.68" ry="15" fill="#0d1526" opacity="0.26" filter="url(#fBlur14)"/>
+  <ellipse cx="256" cy="452" rx="99.2" ry="7" fill="#0d1526" opacity="0.34" filter="url(#fBlur6)"/>
+
+      <path d="M 363 194 L 397 177 L 397 431 L 363 448 Z"
+            fill="#afb1b4"/>
+      <path d="M 149 194 L 183 177 L 397 177 L 363 194 Z"
+            fill="#f5f8fb"/>
+<g clip-path="url(#p45clip)">
+  <rect x="149" y="194" width="214" height="254" rx="4" fill="url(#p45body)"/>
+  
+  <g>
+    <rect x="176.82" y="254.96" width="158.35999999999999" height="127" rx="9.501599999999998"
+          fill="#ffffff" opacity="0.95"/>
+    <rect x="176.82" y="254.96" width="158.35999999999999" height="127" rx="9.501599999999998"
+          fill="none" stroke="#0b1220" stroke-opacity="0.1"/>
+    <rect x="208.49200000000002" y="280.36" width="32.30544" height="6.3500000000000005" rx="3"
+          fill="#5b8fc9" opacity="0.9"/>
+    <rect x="208.49200000000002" y="298.14" width="95.01599999999999" height="12.700000000000001" rx="4"
+          fill="#39424f" opacity="0.82"/>
+    <rect x="208.49200000000002" y="321" width="68.41152" height="8.89" rx="3"
+          fill="#39424f" opacity="0.5"/>
+    <rect x="208.49200000000002" y="338.78000000000003" width="42.7572" height="5.715" rx="2"
+          fill="#8f9aa8" opacity="0.72"/>
+    <text x="303.508" y="366.72" text-anchor="end"
+             font-family="Helvetica, Arial, sans-serif" font-size="13.97"
+             fill="#8f9aa8" opacity="0.85">10 매</text>
+  </g>
+  
+  <rect x="0" y="0" width="512" height="512" fill="url(#p45curve)"/>
+  <rect x="0" y="0" width="512" height="512" fill="none"/>
+</g>
+<rect x="149" y="194" width="214" height="254" rx="4" fill="none" stroke="#0b1220" stroke-opacity="0.16" stroke-width="1.5"/>
+
+</svg>

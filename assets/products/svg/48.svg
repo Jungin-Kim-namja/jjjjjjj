@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <filter id="fBlur14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="fBlur6" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="fBlur3" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
+    <linearGradient id="p48body" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#a3947a" stop-opacity="1"/><stop offset="6%" stop-color="#ccba99" stop-opacity="1"/><stop offset="17%" stop-color="#ffeac4" stop-opacity="1"/><stop offset="28%" stop-color="#fff0d5" stop-opacity="1"/><stop offset="36%" stop-color="#ffecc9" stop-opacity="1"/><stop offset="54%" stop-color="#ffe8bf" stop-opacity="1"/><stop offset="74%" stop-color="#e8d3ae" stop-opacity="1"/><stop offset="90%" stop-color="#bdac8d" stop-opacity="1"/><stop offset="100%" stop-color="#998b73" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p48cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#826837" stop-opacity="1"/><stop offset="10%" stop-color="#caa256" stop-opacity="1"/><stop offset="24%" stop-color="#f1ddb7" stop-opacity="1"/><stop offset="33%" stop-color="#e5bf77" stop-opacity="1"/><stop offset="50%" stop-color="#e0b45f" stop-opacity="1"/><stop offset="68%" stop-color="#b8944e" stop-opacity="1"/><stop offset="86%" stop-color="#e7c582" stop-opacity="1"/><stop offset="100%" stop-color="#7d6535" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p48acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#815814" stop-opacity="1"/><stop offset="6%" stop-color="#a16e19" stop-opacity="1"/><stop offset="17%" stop-color="#cd9331" stop-opacity="1"/><stop offset="28%" stop-color="#dbb26b" stop-opacity="1"/><stop offset="36%" stop-color="#d29d43" stop-opacity="1"/><stop offset="54%" stop-color="#c98a1f" stop-opacity="1"/><stop offset="74%" stop-color="#b77e1c" stop-opacity="1"/><stop offset="90%" stop-color="#956617" stop-opacity="1"/><stop offset="100%" stop-color="#795313" stop-opacity="1"/></linearGradient>
+    <linearGradient id="p48curve" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0a1020" stop-opacity="0.4"/><stop offset="14%" stop-color="#0a1020" stop-opacity="0.1"/><stop offset="26%" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="34%" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="58%" stop-color="#0a1020" stop-opacity="0"/><stop offset="82%" stop-color="#0a1020" stop-opacity="0.16"/><stop offset="100%" stop-color="#0a1020" stop-opacity="0.42"/></linearGradient>
+    <clipPath id="p48clip"><path d="M 166 302 L 346 302 L 354 436
+             Q 354 448 338 448 L 174 448
+             Q 158 448 158 436 Z"/></clipPath>
+  </defs>
+
+  <ellipse cx="256" cy="458" rx="139.92000000000002" ry="15" fill="#0d1526" opacity="0.26" filter="url(#fBlur14)"/>
+  <ellipse cx="256" cy="452" rx="84.80000000000001" ry="7" fill="#0d1526" opacity="0.34" filter="url(#fBlur6)"/>
+
+      <rect x="150" y="262" width="212" height="50" rx="10" fill="url(#p48cap)"/>
+      <rect x="150" y="262" width="212" height="8" rx="4" fill="#fff" opacity="0.26"/>
+<g clip-path="url(#p48clip)">
+  <path d="M 166 302 L 346 302 L 354 436
+             Q 354 448 338 448 L 174 448
+             Q 158 448 158 436 Z" fill="url(#p48body)"/>
+  
+  <g>
+    <rect x="191.32" y="331.2" width="129.36" height="80.30000000000001" rx="7.7616000000000005"
+          fill="#ffffff" opacity="0.95"/>
+    <rect x="191.32" y="331.2" width="129.36" height="80.30000000000001" rx="7.7616000000000005"
+          fill="none" stroke="#0b1220" stroke-opacity="0.1"/>
+    <rect x="217.192" y="347.26" width="26.38944" height="4.015000000000001" rx="3"
+          fill="#c98a1f" opacity="0.9"/>
+    <rect x="217.192" y="358.502" width="77.616" height="8.030000000000001" rx="4"
+          fill="#39424f" opacity="0.82"/>
+    <rect x="217.192" y="372.956" width="55.88352" height="5.621000000000001" rx="3"
+          fill="#39424f" opacity="0.5"/>
+    <rect x="217.192" y="384.198" width="34.9272" height="4" rx="2"
+          fill="#8f9aa8" opacity="0.72"/>
+    <text x="294.808" y="401.864" text-anchor="end"
+             font-family="Helvetica, Arial, sans-serif" font-size="9"
+             fill="#8f9aa8" opacity="0.85">60 매</text>
+  </g>
+  
+  <rect x="0" y="0" width="512" height="512" fill="url(#p48curve)"/>
+  <rect x="0" y="0" width="512" height="512" fill="none"/>
+</g>
+<path d="M 166 302 L 346 302 L 354 436
+             Q 354 448 338 448 L 174 448
+             Q 158 448 158 436 Z" fill="none" stroke="#0b1220" stroke-opacity="0.16" stroke-width="1.5"/>
+
+</svg>
